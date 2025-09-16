@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!--Course: SWE2710-->
+<!--Fall 2024-->
+<!--Wordle Project-->
+<!--Created: 10/28/2024-->
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?scenebuilder-stylesheet wordle.css?>
+
+<VBox prefHeight="625.0" prefWidth="600.0" style="-fx-background-color:#161616" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="wordle.Controller">
+    <stylesheets>
+        <URL value="@wordle.css" />
+    </stylesheets>
+    <BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="620.0" prefWidth="600.0" stylesheets="@wordle.css">
+        <center>
+            <GridPane fx:id="guessPane" hgap="3.0" maxHeight="304.0" maxWidth="200.0" prefHeight="325.0" prefWidth="200.0" vgap="3.0" BorderPane.alignment="CENTER">
+                <columnConstraints>
+                    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                    <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+                </columnConstraints>
+                <rowConstraints>
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+                    <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+               <RowConstraints />
+                </rowConstraints>
+                <padding>
+                    <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+                </padding>
+                <Label fx:id="letter01" prefHeight="61.0" prefWidth="34.0" />
+                <Label fx:id="letter02" prefWidth="34.0" GridPane.columnIndex="1" />
+                <Label fx:id="letter03" prefWidth="34.0" GridPane.columnIndex="2" />
+                <Label fx:id="letter04" prefWidth="34.0" GridPane.columnIndex="3" />
+                <Label fx:id="letter05" prefWidth="34.0" GridPane.columnIndex="4" />
+                <Label fx:id="letter11" layoutX="20.0" layoutY="20.0" prefWidth="34.0" GridPane.rowIndex="1" />
+                <Label fx:id="letter12" layoutX="20.0" layoutY="59.0" prefWidth="34.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                <Label fx:id="letter13" layoutX="20.0" layoutY="59.0" prefWidth="34.0" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+                <Label fx:id="letter14" layoutX="95.0" layoutY="59.0" prefWidth="34.0" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+                <Label fx:id="letter15" layoutX="132.0" layoutY="59.0" prefWidth="34.0" GridPane.columnIndex="4" GridPane.rowIndex="1" />
+                <Label fx:id="letter21" layoutX="20.0" layoutY="59.0" prefWidth="34.0" GridPane.rowIndex="2" />
+                <Label fx:id="letter22" layoutX="20.0" layoutY="99.0" prefWidth="34.0" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                <Label fx:id="letter23" layoutX="57.0" layoutY="99.0" prefWidth="34.0" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+                <Label fx:id="letter24" layoutX="95.0" layoutY="99.0" prefWidth="34.0" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+                <Label fx:id="letter25" layoutX="132.0" layoutY="99.0" prefWidth="34.0" GridPane.columnIndex="4" GridPane.rowIndex="2" />
+                <Label fx:id="letter31" layoutX="20.0" layoutY="59.0" prefWidth="34.0" GridPane.rowIndex="3" />
+                <Label fx:id="letter32" layoutX="20.0" layoutY="138.0" prefWidth="34.0" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                <Label fx:id="letter33" layoutX="57.0" layoutY="138.0" prefWidth="34.0" GridPane.columnIndex="2" GridPane.rowIndex="3" />
+                <Label fx:id="letter34" layoutX="95.0" layoutY="138.0" prefWidth="34.0" GridPane.columnIndex="3" GridPane.rowIndex="3" />
+                <Label fx:id="letter35" layoutX="132.0" layoutY="138.0" prefWidth="34.0" GridPane.columnIndex="4" GridPane.rowIndex="3" />
+                <Label fx:id="letter41" layoutX="20.0" layoutY="138.0" prefWidth="34.0" GridPane.rowIndex="4" />
+                <Label fx:id="letter42" layoutX="20.0" layoutY="138.0" prefWidth="34.0" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                <Label fx:id="letter43" layoutX="20.0" layoutY="138.0" prefWidth="34.0" GridPane.columnIndex="2" GridPane.rowIndex="4" />
+                <Label fx:id="letter44" layoutX="20.0" layoutY="138.0" prefWidth="34.0" GridPane.columnIndex="3" GridPane.rowIndex="4" />
+                <Label fx:id="letter45" prefWidth="34.0" GridPane.columnIndex="4" GridPane.rowIndex="4" />
+                <Label fx:id="letter51" layoutX="20.0" layoutY="177.0" prefWidth="34.0" GridPane.rowIndex="5" />
+                <Label fx:id="letter52" layoutX="20.0" layoutY="217.0" prefWidth="34.0" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+                <Label fx:id="letter53" layoutX="57.0" layoutY="217.0" prefWidth="34.0" GridPane.columnIndex="2" GridPane.rowIndex="5" />
+                <Label fx:id="letter54" layoutX="95.0" layoutY="217.0" prefWidth="34.0" GridPane.columnIndex="3" GridPane.rowIndex="5" />
+                <Label fx:id="letter55" layoutX="132.0" layoutY="217.0" prefWidth="34.0" GridPane.columnIndex="4" GridPane.rowIndex="5" />
+            </GridPane>
+        </center>
+        <bottom>
+            <GridPane fx:id="gridPane" alignment="CENTER" hgap="5" prefHeight="59.0" prefWidth="580.0" vgap="5" GridPane.rowIndex="1">
+                <!-- First row -->
+                <Button fx:id="Q" onAction="#handleButtonPress" text="Q" GridPane.columnIndex="0" />
+                <Button fx:id="W" onAction="#handleButtonPress" text="W" GridPane.columnIndex="1" />
+                <Button fx:id="E" onAction="#handleButtonPress" text="E" GridPane.columnIndex="2" />
+                <Button fx:id="R" onAction="#handleButtonPress" text="R" GridPane.columnIndex="3" />
+                <Button fx:id="T" onAction="#handleButtonPress" text="T" GridPane.columnIndex="4" />
+                <Button fx:id="Y" onAction="#handleButtonPress" text="Y" GridPane.columnIndex="5" />
+                <Button fx:id="U" onAction="#handleButtonPress" text="U" GridPane.columnIndex="6" />
+                <Button fx:id="I" onAction="#handleButtonPress" text="I" GridPane.columnIndex="7" />
+                <Button fx:id="O" onAction="#handleButtonPress" text="O" GridPane.columnIndex="8" />
+                <Button fx:id="P" onAction="#handleButtonPress" text="P" GridPane.columnIndex="9" />
+
+                <!-- Second row -->
+                <Button fx:id="A" onAction="#handleButtonPress" text="A" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                <Button fx:id="S" onAction="#handleButtonPress" text="S" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+                <Button fx:id="D" onAction="#handleButtonPress" text="D" GridPane.columnIndex="2" GridPane.rowIndex="1" />
+                <Button fx:id="F" onAction="#handleButtonPress" text="F" GridPane.columnIndex="3" GridPane.rowIndex="1" />
+                <Button fx:id="G" onAction="#handleButtonPress" text="G" GridPane.columnIndex="4" GridPane.rowIndex="1" />
+                <Button fx:id="H" onAction="#handleButtonPress" text="H" GridPane.columnIndex="5" GridPane.rowIndex="1" />
+                <Button fx:id="J" onAction="#handleButtonPress" text="J" GridPane.columnIndex="6" GridPane.rowIndex="1" />
+                <Button fx:id="K" onAction="#handleButtonPress" text="K" GridPane.columnIndex="7" GridPane.rowIndex="1" />
+                <Button fx:id="L" onAction="#handleButtonPress" text="L" GridPane.columnIndex="8" GridPane.rowIndex="1" />
+
+                <!-- Third row -->
+                <Button fx:id="Z" onAction="#handleButtonPress" text="Z" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                <Button fx:id="X" onAction="#handleButtonPress" text="X" GridPane.columnIndex="2" GridPane.rowIndex="2" />
+                <Button fx:id="C" onAction="#handleButtonPress" text="C" GridPane.columnIndex="3" GridPane.rowIndex="2" />
+                <Button fx:id="V" onAction="#handleButtonPress" text="V" GridPane.columnIndex="4" GridPane.rowIndex="2" />
+                <Button fx:id="B" onAction="#handleButtonPress" text="B" GridPane.columnIndex="5" GridPane.rowIndex="2" />
+                <Button fx:id="N" onAction="#handleButtonPress" text="N" GridPane.columnIndex="6" GridPane.rowIndex="2" />
+                <Button fx:id="M" onAction="#handleButtonPress" text="M" GridPane.columnIndex="7" GridPane.rowIndex="2" />
+
+                <!-- Enter and Backspace -->
+                <Button fx:id="enter" onAction="#handleEnterButtonPress" onKeyPressed="#handleEnterKeyPress" prefHeight="44.0" prefWidth="74.0" text="ENTER" GridPane.columnIndex="0" GridPane.columnSpan="2" GridPane.rowIndex="3" />
+                <Button fx:id="backspace" onAction="#handleBackspaceButtonPress" prefHeight="19.0" prefWidth="80.0" text="BACK" GridPane.columnIndex="8" GridPane.columnSpan="2" GridPane.rowIndex="3">
+                    <graphic>
+               </graphic></Button>
+                <BorderPane.margin>
+                    <Insets top="10.0" />
+                </BorderPane.margin>
+            <columnConstraints>
+               <ColumnConstraints />
+               <ColumnConstraints />
+               <ColumnConstraints />
+               <ColumnConstraints />
+               <ColumnConstraints />
+               <ColumnConstraints />
+               <ColumnConstraints />
+               <ColumnConstraints />
+               <ColumnConstraints />
+               <ColumnConstraints />
+            </columnConstraints>
+            <rowConstraints>
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+            </rowConstraints>
+            </GridPane>
+        </bottom>
+        <top>
+            <AnchorPane prefHeight="96.0" prefWidth="600.0" BorderPane.alignment="CENTER">
+                <Button fx:id="loadButton" layoutX="8.0" layoutY="7.0" mnemonicParsing="false" onAction="#changeDictionary" text="LOAD" />
+                <Button fx:id="logoutButton" layoutX="508.0" layoutY="7.0" mnemonicParsing="false" onAction="#handleLogout" styleClass="logout" text="LOGOUT" />
+                <Label fx:id="toastMessage" alignment="CENTER" contentDisplay="CENTER" layoutX="175.0" layoutY="29.0" lineSpacing="1.0" prefWidth="250.0" styleClass="toast" textAlignment="CENTER" />
+            </AnchorPane>
+        </top>
+    </BorderPane>
+</VBox>
