@@ -1,6 +1,5 @@
 # Wordle
 
-
 ## Description
 In this project, we aim to recreate Wordle with as many features as we can implement.
 
@@ -27,6 +26,21 @@ In this project, we aim to recreate Wordle with as many features as we can imple
 - Dr. Riley - SCRUM Master
 - ChatGPT - Used as an aid for creating acceptance criteria.
 - [Wordle](https://www.nytimes.com/games/wordle/index.html) - Inspiration for the project and Wordle Logo
+
+## Academic Integrity Notice
+This repository contains coursework completed for SWE 2710 at Milwaukee School of Engineering. 
+
+**Important:** If you are a current student in this or a similar course:
+- Do not copy or submit this work as your own
+- Use this repository only as a reference for learning
+- Violation of academic integrity policies is your responsibility
+- Always follow your institution's honor code and collaboration policies
+
+## Disclaimer
+- This code is provided for educational and reference purposes only
+- No warranty is provided regarding correctness or fitness for any purpose
+- The author is not responsible for any consequences of using this code
+- Some implementations may be student-level solutions and not production-ready
 
 ## MIT License
 Copyright 2024 TeamC
